@@ -114,7 +114,12 @@ Error recovery: Multiple fallback methods for failed downloads
 
 User confirmation: Prompts before major actions
 
-Legal Notice
+⚠️ DISCLAIMER:
+
+This project is built using freely available resources from the internet. I do not profit from this work in any way. It is created solely for personal use and to simplify access for myself.
+
+This tool transforms the complex process of YouTube audio downloading into a simple, reliable, and organized experience suitable for both technical and non-technical users.
+
 The script is designed for:
 
 Downloading content you own or have permission to download
@@ -124,19 +129,4 @@ Personal use and backup purposes
 Content that is freely available on YouTube
 
 Users are responsible for complying with copyright laws and YouTube's Terms of Service in their region.
-
-Ease of Use
-No technical knowledge required: Simple menu-driven interface
-
-Automatic setup: Checks and guides for required software
-
-Comprehensive help: Built-in logging and error explanations
-
-One-click operation: From URL to organized MP3 files
-
-⚠️ DISCLAIMER:
-
-This project is built using freely available resources from the internet. I do not profit from this work in any way. It is created solely for personal use and to simplify access for myself.
-
-This tool transforms the complex process of YouTube audio downloading into a simple, reliable, and organized experience suitable for both technical and non-technical users.
 
